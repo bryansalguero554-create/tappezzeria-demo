@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self' data:; form-action 'none'; base-uri 'none'; require-trusted-types-for 'script'; trusted-types 'none'"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo: Tappezzeria Mandelli, Calco (LC): tende, divani e poltrone su misura</title>
+<meta name="description" content="Tappezzeria e tendaggi a Calco, provincia di Lecco. Tende per interni e da sole, rifacimento di divani e sedie, materassi, letti e moquette. Richiedi un sopralluogo.">
+<meta name="theme-color" content="#dcbfc4">
+<link rel="icon" href="img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/landing.css">
+<script type="module" src="js/landing.js"></script>
+<link rel="stylesheet" href="css/demo.css"></head>
+<body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="top">
+  <a class="brand" href="index.html">Tappezzeria Mandelli</a>
+  <nav aria-label="Principale"><a href="#servizi">Cosa facciamo</a><a href="#fasi">Come lavoriamo</a><a href="#prima-dopo">Prima e dopo</a><a href="#orari">Orari</a><a href="#contatti">Contatti</a></nav>
+  <a class="login" href="accedi.html" data-login>Accedi</a>
+  <a class="btn small" href="#richiesta">Richiedi un sopralluogo</a>
+</header>
+<main id="contenuto">
+  <div class="show">
+    <div class="stage"><canvas aria-hidden="true"></canvas><img class="poster" src="img/dopo.webp" alt="" loading="lazy" width="1500" height="1200"></div>
+    <div class="panels">
+      <section class="panel hero" data-scene="hero">
+        <h1>Tende e poltrone, su misura a Calco.</h1>
+        <p>Cuciamo tende, rivestiamo divani e sedie, rifacciamo imbottiture. Per case e attività della provincia di Lecco.</p>
+        <div class="actions"><a class="btn" href="#richiesta">Richiedi un sopralluogo</a><a class="btn plain" href="tel:+39039508400">Chiama 039 508400</a></div>
+        <p class="when"><strong class="state"></strong><a href="#orari"><span class="nb">Lun–ven 8:00–12:00 e 14:00–19:30,</span> <span class="nb">sab 8:00–12:00</span></a></p>
+      </section>
+      <section class="panel" data-scene="open"><h2>Il lavoro vero sta sotto la stoffa.</h2><p>Una poltrona comoda è fatta a strati. Quando si rifà, si controllano uno per uno.</p></section>
+      <section class="panel layer" data-scene="cover"><h3>Il rivestimento</h3><p>Tagliato sulla forma, con il disegno allineato. Bottoni, bordini e borchie tengono la stoffa in tensione.</p></section>
+      <section class="panel layer" data-scene="foam"><h3>L’imbottitura</h3><p>Dà la forma e l’accoglienza. Se ha ceduto, cambiare solo la stoffa non basta.</p></section>
+      <section class="panel layer" data-scene="springs"><h3>Molle e cinghie</h3><p>Reggono il peso. Sono loro, quando si allentano, a far sprofondare la seduta.</p></section>
+      <section class="panel layer" data-scene="frame"><h3>Il fusto</h3><p>Se il legno è sano, la poltrona merita di essere rifatta invece che buttata.</p></section>
+      <section class="panel" data-scene="dress">
+        <h2>Ora scegli la stoffa.</h2>
+        <fieldset class="swatches"><legend>Prova un tessuto sulla poltrona</legend></fieldset>
+        <div aria-live="polite"><p class="fabric-name"></p><p class="fabric-note"></p></div>
+        <a class="btn" href="#richiesta" data-use-fabric>Richiedi con questo tessuto</a>
+        <p class="hint">Tessuti dimostrativi. Il campionario vero si tocca in laboratorio.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="band" id="servizi">
+    <div class="intro"><h2>Cosa facciamo</h2><p>Per l’abitazione, il negozio, lo studio o il ristorante. Apri un campione per vedere i dettagli.</p></div>
+    <div class="book">
+      <article class="leaf on"><img src="img/tende-1600.webp" srcset="img/tende-800.webp 800w, img/tende-1600.webp 1600w" sizes="(max-width: 62rem) 100vw, 60vw" alt="Tenda in lino grigio a tutta altezza accanto a una finestra" loading="lazy"><button aria-expanded="true"><span>Tende per interni</span></button><div class="txt"><h3>Tende per interni</h3><p>Tende su misura, veneziane, binari e zanzariere.</p><a class="btn small" href="#richiesta" data-service="interni">Richiedi per le tende</a></div></article>
+      <article class="leaf"><img src="img/sole-1600.webp" srcset="img/sole-800.webp 800w, img/sole-1600.webp 1600w" sizes="(max-width: 62rem) 100vw, 60vw" alt="Tende da sole a righe bianche e nere sopra i tavoli di un locale" loading="lazy"><button aria-expanded="false"><span>Tende da sole</span></button><div class="txt"><h3>Tende da sole e da esterno</h3><p>Per balconi, terrazzi, vetrine e dehors.</p><a class="btn small" href="#richiesta" data-service="sole">Richiedi per l’esterno</a></div></article>
+      <article class="leaf"><img src="img/divani-1600.webp" srcset="img/divani-800.webp 800w, img/divani-1600.webp 1600w" sizes="(max-width: 62rem) 100vw, 60vw" alt="Bracciolo di una poltrona rivestito in tessuto color senape" loading="lazy"><button aria-expanded="false"><span>Divani e sedie</span></button><div class="txt"><h3>Divani, poltrone e sedie</h3><p>Rivestimento e rifacimento di pezzi che hai già, e divani imbottiti nuovi.</p><a class="btn small" href="#richiesta" data-service="divani">Richiedi per un divano</a></div></article>
+      <article class="leaf"><img src="img/letti-1600.webp" srcset="img/letti-800.webp 800w, img/letti-1600.webp 1600w" sizes="(max-width: 62rem) 100vw, 60vw" alt="Letto con testiera imbottita capitonné" loading="lazy"><button aria-expanded="false"><span>Materassi e letti</span></button><div class="txt"><h3>Materassi e letti</h3><p>Materassi, letti e testiere imbottite.</p><a class="btn small" href="#richiesta" data-service="letti">Richiedi per il letto</a></div></article>
+      <article class="leaf"><img src="img/moquette-1600.webp" srcset="img/moquette-800.webp 800w, img/moquette-1600.webp 1600w" sizes="(max-width: 62rem) 100vw, 60vw" alt="Moquette a righe illuminata dal sole" loading="lazy"><button aria-expanded="false"><span>Moquette</span></button><div class="txt"><h3>Moquette</h3><p>Per stanze, uffici e negozi.</p><a class="btn small" href="#richiesta" data-service="moquette">Richiedi per la moquette</a></div></article>
+    </div>
+  </section>
+
+  <section class="band steps-band" id="fasi">
+    <div class="intro"><h2>Dal primo metro all’ultimo punto</h2></div>
+    <ol class="steps">
+      <svg aria-hidden="true" preserveAspectRatio="none"><defs><mask id="cucito" maskUnits="userSpaceOnUse" x="-20" y="-20" width="4000" height="4000"><path class="veil"/></mask></defs><path class="thread" mask="url(#cucito)"/></svg>
+      <li><h3>Sopralluogo</h3><p>Veniamo a vedere e a prendere le misure.</p></li>
+      <li><h3>Scelta del tessuto</h3><p>Guardi e tocchi i campioni, con la luce giusta.</p></li>
+      <li><h3>Preventivo</h3><p>Lo ricevi scritto, con cosa comprende. Si parte solo quando lo accetti.</p></li>
+      <li><h3>Lavorazione e posa</h3><p>Segui lo stato dal sito e concordiamo la consegna.</p></li>
+    </ol>
+  </section>
+
+  <section class="band compare-band" id="prima-dopo">
+    <div class="intro"><h2>Stessa poltrona, altra vita</h2><p>Trascina per vedere come cambia una seduta stanca dopo il rifacimento.</p><p class="hint">Ricostruzione 3D illustrativa.</p></div>
+    <div class="compare"><img src="img/dopo.webp" alt="Dopo: la poltrona rifatta, con velluto nuovo e seduta piena" loading="lazy" width="1500" height="1200"><img class="old" src="img/prima.webp" alt="Prima: la poltrona con tessuto sbiadito, macchie e seduta sfondata" loading="lazy" width="1500" height="1200"><b>Prima</b><b>Dopo</b><div class="knob" aria-hidden="true"><svg width="26" height="14" viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 1 1 7l6 6M19 1l6 6-6 6"/></svg></div><input type="range" min="0" max="100" value="50" aria-label="Confronto tra prima e dopo"></div>
+  </section>
+
+  <section class="band" id="idee">
+    <div class="intro"><h2>Idee da portare a casa</h2></div>
+    <div class="wallpics">
+      <figure><img src="img/rotoli-800.webp" alt="Rotoli di stoffa colorata su uno scaffale" loading="lazy"></figure>
+      <figure><img src="img/capitonne-800.webp" alt="Dettaglio di capitonné in velluto azzurro" loading="lazy"></figure>
+      <figure><img src="img/testiera-800.webp" alt="Testiera capitonné con cornice in legno intagliato" loading="lazy"></figure>
+      <figure><img src="img/sipario-1600.webp" alt="Poltrona davanti a una tenda dorata a tutta parete" loading="lazy"></figure>
+    </div>
+    <p class="caption">Le fotografie di questa pagina sono immagini d’ambientazione, non lavori del laboratorio.</p>
+  </section>
+
+  <section class="band reviews" id="recensioni">
+    <div class="score">4,4</div>
+    <div><h2>su 5, dicono i clienti su Google</h2><p>Media di 16 recensioni al 30 dicembre 2026. Tra gli apprezzamenti: le tende su misura, la cura dei dettagli, la puntualità e la cordialità.</p><a class="btn plain" rel="noopener noreferrer" target="_blank" href="https://www.google.com/maps/search/?api=1&amp;query=Tappezzeria%20Mandelli%20Via%20Nazionale%2055%20Calco">Leggi le recensioni su Google</a></div>
+  </section>
+
+  <section class="band ask-band" id="richiesta">
+    <aside><h2>Richiedi un sopralluogo</h2><p>Bastano due minuti. Più dettagli e foto ci dai, più precisa sarà la risposta.</p><p>Non serve un account: ricevi un link per seguire la richiesta. Se preferisci avere tutto in un posto, <a href="accedi.html">crea un account</a>.</p><p>Preferisci parlare? <a href="tel:+39039508400">039 508400</a></p></aside>
+    <div class="askbox">
+      <form class="ask" novalidate>
+        <fieldset><legend>Il lavoro</legend>
+          <div class="field"><span class="label" id="l-serv">Di cosa si tratta?</span><div class="chips" role="radiogroup" aria-labelledby="l-serv">
+            <label><input type="radio" name="service" value="interni"><span>Tende per interni</span></label><label><input type="radio" name="service" value="sole"><span>Tende da sole</span></label><label><input type="radio" name="service" value="divani"><span>Divani, poltrone, sedie</span></label><label><input type="radio" name="service" value="letti"><span>Materassi e letti</span></label><label><input type="radio" name="service" value="moquette"><span>Moquette</span></label><label><input type="radio" name="service" value="altro"><span>Altro</span></label></div></div>
+          <div class="field"><label for="f-details">Descrivi cosa ti serve</label><textarea id="f-details" name="details" maxlength="2000" placeholder="Per esempio: due poltrone da rivestire, la seduta ha ceduto."></textarea></div>
+          <div class="row four"><div class="field"><label for="f-w">Larghezza, cm</label><input id="f-w" name="width" inputmode="numeric"></div><div class="field"><label for="f-h">Altezza, cm</label><input id="f-h" name="height" inputmode="numeric"></div><div class="field"><label for="f-d">Profondità, cm</label><input id="f-d" name="depth" inputmode="numeric"></div><div class="field"><label for="f-q">Quantità</label><input id="f-q" name="quantity" inputmode="numeric" value="1"></div></div>
+          <p class="hint">Misure indicative e facoltative: quelle definitive le prendiamo noi.</p>
+          <div class="field"><label for="f-fabric">Tessuto o colore preferito (facoltativo)</label><input id="f-fabric" name="fabric" maxlength="80"></div>
+          <div class="field"><span class="label">Foto (facoltative, fino a 5)</span><div class="drop"><strong>Scegli o trascina qui le foto</strong><span class="hint">Togliamo posizione e altri dati nascosti prima dell’invio.</span><input type="file" accept="image/*" multiple aria-label="Scegli le foto"></div><ul class="thumbs"></ul></div>
+        </fieldset>
+        <fieldset><legend>I tuoi contatti</legend>
+          <div class="row"><div class="field"><label for="f-name">Nome e cognome</label><input id="f-name" name="name" autocomplete="name" maxlength="80"></div><div class="field"><label for="f-town">Comune</label><input id="f-town" name="town" autocomplete="address-level2" maxlength="80"></div></div>
+          <div class="row"><div class="field"><label for="f-phone">Telefono</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" maxlength="25"></div><div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="254"></div></div>
+          <div class="field"><label for="f-av">Quando possiamo venire? (facoltativo)</label><input id="f-av" name="availability" maxlength="200" placeholder="Per esempio: martedì o giovedì dopo le 17"></div>
+          <div class="trap" aria-hidden="true"><label>Sito web <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="field"><label class="check"><input type="checkbox" name="privacy"><span>Ho letto l’<a href="privacy.html" target="_blank">informativa privacy</a>.</span></label></div>
+        </fieldset>
+        <div class="field"><p class="err" role="alert" hidden></p><div><button class="btn" type="submit">Invia la richiesta</button></div></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="band info" id="contatti">
+    <div><h2>Vieni in laboratorio</h2><a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Via%20Nazionale%2055%2C%2023885%20Calco%20LC" target="_blank" rel="noopener noreferrer">Via Nazionale 55, 23885 Calco (LC)</a><p>Serviamo tutta la provincia di Lecco.</p></div>
+    <div id="orari"><h3>Orari</h3><p class="state"></p><table class="hours"><tbody><tr data-days="1 2 3 4 5"><th scope="row">Lunedì–venerdì</th><td>8:00–12:00<br>14:00–19:30</td></tr><tr data-days="6"><th scope="row">Sabato</th><td>8:00–12:00</td></tr><tr data-days="0"><th scope="row">Domenica</th><td>Chiuso</td></tr></tbody></table><p class="hint">Nei periodi di festa telefona prima di passare.</p></div>
+    <div><h3>Contatti</h3><a class="big" href="tel:+39039508400">039 508400</a><a href="mailto:tappezzeriamandelli@gmail.com">tappezzeriamandelli@gmail.com</a></div>
+  </section>
+</main>
+<footer><p>Mandelli Giacomo &amp; Figli, P. IVA 00926300138<br>Lunedì–venerdì 8:00–12:00 e 14:00–19:30, sabato 8:00–12:00, domenica chiuso</p><a href="privacy.html">Privacy</a><a href="accedi.html">Area clienti</a><a href="laboratorio.html">Laboratorio</a></footer>
+<div class="demo-bar noprint" role="note">Proposta dimostrativa, non è il sito ufficiale. I dati inseriti restano nel tuo browser. <a href="accedi.html">Esplora la demo</a></div></body>
+</html>

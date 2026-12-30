@@ -1,0 +1,2 @@
+export const SERVICES = {"interni":"Tende per interni","sole":"Tende da sole e da esterno","divani":"Divani, poltrone e sedie","letti":"Materassi e letti","moquette":"Moquette","altro":"Altro"};
+export const STATUSES = {"nuova":"Nuova","sopralluogo":"Sopralluogo","preventivo":"Preventivo","confermata":"Da preparare","lavorazione":"In lavorazione","pronta":"Pronta","consegnata":"Consegnata","annullata":"Annullata"};
