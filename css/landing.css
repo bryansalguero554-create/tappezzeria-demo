@@ -81,3 +81,4 @@ footer { background: var(--ink); color: #fff; padding: 2.5rem var(--gap); displa
 .panel .when { display: grid; gap: .1rem; font-size: 1rem; max-width: none; } .when .state.open { color: inherit; }
 @media (max-width: 44rem) { .hero { padding-bottom: 1.25rem; gap: .8rem; } .hero .actions { gap: .55rem; } }
 .nb { white-space: nowrap; }
+@media (min-width: 44.01rem) and (max-aspect-ratio: 9/10) { .panel { align-content: end; padding-bottom: 6rem; } }
